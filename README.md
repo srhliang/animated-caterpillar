@@ -87,9 +87,3 @@ Your Gleam code (plus shape/speed) is the level designer.
 | `src/examples.gleam` | Starter drawings |
 | `extension.txt` | Problem 12 extension write-up |
 | `test/` | Graded tests (do not edit) |
-
-## Notes
-
-- Caterpillar Mode defaults to **off** so normal animation grading stays unchanged.
-- Do not modify `test/`; Gradescope runs its own copy.
-- For agent/course constraints while working on this repo, see `AGENTS.md`.
